@@ -1,0 +1,34 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+  <!-- Deep rounded squircle container -->
+  <path
+      android:fillColor="#181D26"
+      android:pathData="M24,12h60c6.63,0 12,5.37 12,12v60c0,6.63 -5.37,12 -12,12H24c-6.63,0 -12,-5.37 -12,-12V24c0,-6.63 5.37,-12 12,-12z"/>
+  <!-- Remote body outline -->
+  <path
+      android:fillColor="#222B38"
+      android:pathData="M38,20h32c4.42,0 8,3.58 8,8v52c0,4.42 -3.58,8 -8,8H38c-4.42,0 -8,-3.58 -8,-8V28c0,-4.42 3.58,-8 8,-8z"/>
+  <!-- Top LED / Power indicator in Cyan -->
+  <path
+      android:fillColor="#00A8E1"
+      android:pathData="M54,26m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0"/>
+  <!-- D-Pad outer ring -->
+  <path
+      android:fillColor="#151A22"
+      android:pathData="M54,34a14,14 0,1 0,0.001,0z"/>
+  <!-- D-Pad center button in Cyan -->
+  <path
+      android:fillColor="#00A8E1"
+      android:pathData="M54,41a7,7 0,1 0,0.001,0z"/>
+  <!-- Bottom buttons row 1 -->
+  <path
+      android:fillColor="#3A4759"
+      android:pathData="M40,64m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0M54,64m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0M68,64m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0"/>
+  <!-- Bottom buttons row 2 -->
+  <path
+      android:fillColor="#3A4759"
+      android:pathData="M40,73m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0M54,73m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0M68,73m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0"/>
+</vector>

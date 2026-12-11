@@ -1,0 +1,1 @@
+['Universal IR', '&#128250; TCL Smart TV', 'Ôû╝', 'Ligar', '&#128308; Modo Infravermelho Ativo (TCL Smart TV)', 'Aponte o topo do celular para a TV (funciona direto, sem precisar de Wi-Fi).', 'Buscar Wi-Fi', 'Controle', 'Apps', 'Aparelhos']

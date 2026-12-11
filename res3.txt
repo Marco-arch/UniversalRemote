@@ -1,0 +1,1 @@
+['CONTROLE UNIVERSAL', 'Conectar Aparelhos', 'Encontre e selecione sua Smart TV (TCL / Wi-Fi).', 'Aparelhos encontrados', 'Escolha sua TV para conectar via Wi-Fi.', 'Buscar Novamente', 'Usar Controle Remoto Universal (IR)', 'Conectar por IP manualmente', 'Toshiba Smart TV', '65C350NS ÔÇó 192.168.0.102', 'Toque para Conectar e Abrir o Controle', 'Controle', 'Apps', 'Aparelhos']

@@ -1,0 +1,1 @@
+['Toshiba Smart TV', '&#128250; Toshiba / VIDAA', 'Ôû╝', 'Ligar', '&#128308; Modo Infravermelho Ativo (Toshiba / VIDAA)', 'Aponte o topo do celular para a TV (funciona direto, sem precisar de Wi-Fi).', 'Wi-Fi: Toshiba Smart TV (192.168.0.102)', 'Trocar TV', 'Controle', 'Apps', 'Aparelhos']
